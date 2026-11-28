@@ -1,0 +1,41 @@
+{% macro faction_cards(factions, all_armies) %}
+<div class="faction-grid">
+  {% for f in factions %}
+  <a class="faction-card theme-{{ f.id }}" href="{{ url(f.url) }}">
+    <div class="card-scene"><img src="{{ url('static/art/' ~ f.id ~ '-infantry.webp') }}" alt="" width="448" height="260" loading="lazy"></div>
+    <div class="faction-caption"><div><span class="micro">{{ all_armies|selectattr('faction','equalto',f.id)|list|length }} armies</span><h3>{{ f.name }}</h3></div><span class="link-arrow" aria-hidden="true">↗</span></div>
+  </a>
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro army_links(armies) %}
+<div class="army-list">
+{% for a in armies %}
+  {% set count = a["items"]|length %}
+  <a href="{{ url(a.url) }}"><div><strong>{{ a.name }}</strong><span>{{ count }} equipment {{ 'model' if count == 1 else 'models' }}</span></div><span class="link-arrow" aria-hidden="true">→</span></a>
+{% endfor %}
+</div>
+{% endmacro %}
+
+{% macro items_grid(items, heading, show_factions=false, factions=[]) %}
+<section class="equipment-section" id="equipment" data-directory>
+  <div class="section-top">
+    <div><p class="micro section-kicker">Model directory</p><h2>{{ heading }}</h2></div>
+    <form class="filters" data-filters hidden role="search">
+      <label class="search-field"><span aria-hidden="true" class="search-icon"></span><span class="sr-only">Search equipment</span><input type="search" placeholder="Search equipment" autocomplete="off" data-search></label>
+      {% if show_factions %}<label class="filter-select"><span class="sr-only">Filter by faction</span><select data-faction><option value="">All factions</option>{% for f in factions %}<option value="{{ f.id }}">{{ f.name }}</option>{% endfor %}<option value="campaign">Misc. units</option></select></label>{% endif %}
+    </form>
+  </div>
+  <div class="equipment-grid">
+    {% for i in items %}
+    <a class="item-card theme-{{ i.faction }}" data-entry data-faction-id="{{ i.faction }}" data-search-text="{{ i.name }} {{ i.unit }} {{ i.id }} {{ i.faction }}" href="{{ url(i.url) }}">
+      <div class="item-stage"><img src="{{ url('static/art/' ~ i.id ~ '.webp') }}" alt="" loading="lazy" width="1100" height="600"></div>
+      <div class="item-caption">{% if i.unit != i.name %}<span class="item-unit">{{ i.unit }}</span>{% endif %}<strong>{{ i.name }}</strong><span class="card-arrow" aria-hidden="true">↗</span></div>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="empty" data-empty hidden>No matching equipment. <button class="text-button" type="button" data-clear>Clear filters</button></p>
+  <p class="sr-only" aria-live="polite" data-result-count></p>
+</section>
+{% endmacro %}

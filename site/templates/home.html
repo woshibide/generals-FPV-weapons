@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% import 'components.html' as ui with context %}
+{% block content %}
+{% set featured = items|selectattr('id','equalto','FPMinigunner')|first %}
+<section class="hero">
+ <div class="shell hero-inner">
+  <div class="hero-copy">
+    <p class="micro hero-kicker"><span></span> Command &amp; Conquer Generals / Zero Hour</p>
+    <h1>Infantry<br><em>armory</em></h1>
+    <p class="hero-desc">First-person equipment from Zero Hour, rebuilt from the weapons and tools carried by its infantry.</p>
+    <a class="button primary" href="#factions">Browse factions <span aria-hidden="true">↓</span></a>
+  </div>
+  {% if featured %}<a class="hero-specimen" href="{{ url(featured.url) }}" aria-label="Inspect the Infantry General’s Minigunner model">
+    <div class="hero-art-plane"><div class="plot-corner c-tl"></div><div class="plot-corner c-br"></div><img fetchpriority="high" src="{{ url('static/art/FPMinigunner.webp') }}" width="1100" height="600" alt="Teal receiver with three silver flutes on the Infantry General's Minigunner"></div>
+    <div class="featured-caption"><div><span class="micro">China / Infantry General</span><strong>Minigunner</strong></div><span class="specimen-action">Inspect model <b aria-hidden="true">↗</b></span></div>
+  </a>{% endif %}
+ </div>
+</section>
+<div class="shell index-content">
+ <section class="factions-section" id="factions">
+  <div class="section-top"><div><p class="micro section-kicker">Army rosters</p><h2>Browse by faction</h2></div><a class="text-link" href="{{ url(misc.url) }}">Misc. units <span aria-hidden="true">→</span></a></div>
+  {{ ui.faction_cards(factions, armies) }}
+ </section>
+ {{ ui.items_grid(items,'All equipment',true,factions) }}
+ {% if extras is defined and extras %}<section class="study-maps"><h2>Study sheets</h2><div>{% for image in extras %}<a href="{{ url(image.src) }}">{{ image.label }} <span aria-hidden="true">↗</span></a>{% endfor %}</div></section>{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,1690 @@
+{
+  "factions": [
+    {
+      "id": "usa",
+      "name": "USA"
+    },
+    {
+      "id": "china",
+      "name": "China"
+    },
+    {
+      "id": "gla",
+      "name": "GLA"
+    },
+    {
+      "id": "campaign",
+      "name": "Miscellaneous units"
+    }
+  ],
+  "armies": [
+    {
+      "id": "usa-standard",
+      "faction": "usa",
+      "name": "Standard USA",
+      "kind": "standard",
+      "description": "Rangers, Missile Defenders and Pathfinders deploy alongside Colonel Burton. Veteran vehicles and aircraft can leave a pilot."
+    },
+    {
+      "id": "usa-air-force",
+      "faction": "usa",
+      "name": "Air Force General",
+      "kind": "general",
+      "description": "General Granger’s infantry retain the Ranger carbine, shoulder launcher and Pathfinder rifle. Pilots carry a radio after ejection."
+    },
+    {
+      "id": "usa-laser",
+      "faction": "usa",
+      "name": "Laser General",
+      "kind": "general",
+      "description": "General Townes fields Rangers, Missile Defenders, Pathfinders and Colonel Burton. The laser specialization changes vehicles and defenses."
+    },
+    {
+      "id": "usa-superweapon",
+      "faction": "usa",
+      "name": "Super Weapon General",
+      "kind": "general",
+      "description": "General Alexander’s infantry use the standard US field equipment, including Burton’s knife and charge pack."
+    },
+    {
+      "id": "china-standard",
+      "faction": "china",
+      "name": "Standard China",
+      "kind": "standard",
+      "description": "Red Guards carry bayonets. Tank Hunters, Hackers and Black Lotus round out the barracks roster."
+    },
+    {
+      "id": "china-infantry",
+      "faction": "china",
+      "name": "Infantry General",
+      "kind": "general",
+      "description": "General Fai replaces the Red Guard with the Minigunner. Tank Hunters, Super Hackers and Super Lotus retain their corresponding retail equipment skins."
+    },
+    {
+      "id": "china-tank",
+      "faction": "china",
+      "name": "Tank General",
+      "kind": "general",
+      "description": "General Kwai keeps the Red Guard, Tank Hunter, Hacker and Black Lotus. The armor specialization retains all four infantry silhouettes."
+    },
+    {
+      "id": "china-nuclear",
+      "faction": "china",
+      "name": "Nuke General",
+      "kind": "general",
+      "description": "General Tao fields the classic bayonet rifle, pointed launcher and two distinct field computers."
+    },
+    {
+      "id": "china-boss",
+      "faction": "china",
+      "name": "Boss General",
+      "kind": "challenge",
+      "description": "General Leang’s challenge army mixes US, Chinese and GLA infantry. Its tunnel supplies RPG Troopers, its combat bike carries a Terrorist and its US vehicles can eject pilots."
+    },
+    {
+      "id": "gla-standard",
+      "faction": "gla",
+      "name": "Standard GLA",
+      "kind": "standard",
+      "description": "Rebels and RPG Troopers share the roster with Jarmen Kell, Hijackers, Saboteurs and the Angry Mob. Workers carry equipment as their jobs change."
+    },
+    {
+      "id": "gla-toxin",
+      "faction": "gla",
+      "name": "Toxin General",
+      "kind": "general",
+      "description": "Dr. Thrax equips Rebels with twin tanks. His skirmish Tunnel Defender uses the regular RPG carrier skin."
+    },
+    {
+      "id": "gla-demolition",
+      "faction": "gla",
+      "name": "Demolition General",
+      "kind": "general",
+      "description": "General Juhziz trains Rebels, RPG Troopers, Terrorists, Angry Mobs and Jarmen Kell. Stinger crews and Workers supply the support equipment."
+    },
+    {
+      "id": "gla-stealth",
+      "faction": "gla",
+      "name": "Stealth General",
+      "kind": "general",
+      "description": "Prince Kassad’s barracks offer Hijackers and Saboteurs alongside Rebels, RPG Troopers, Terrorists, Angry Mobs and Jarmen Kell."
+    },
+    {
+      "id": "gla-gc-toxin",
+      "faction": "gla",
+      "name": "Toxin mission roster",
+      "kind": "campaign",
+      "description": "The GC_Chem retail barracks pairs a Toxin Rebel with the tank-equipped Tunnel Defender. Its build list includes the Hijacker."
+    },
+    {
+      "id": "gla-gc-stealth",
+      "faction": "gla",
+      "name": "Stealth mission roster",
+      "kind": "campaign",
+      "description": "The GC_Slth retail barracks trains Rebels, RPG Troopers, Terrorists, Hijackers and Kell. The separate mission sniper template uses Pathfinder art."
+    }
+  ],
+  "items": [
+    {
+      "id": "FPRanger",
+      "name": "Ranger carbine",
+      "unit": "Ranger",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "A tapered blue-gray fore-end and square stock follow the Ranger’s overhead profile. The Chinese mission Agent carries the same retail mesh.",
+      "model": "models/FPRanger.glb",
+      "thumbnail": "captures/first-person/ranger-held.webp",
+      "skins": [
+        "AIRNGR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Ranger",
+          "src": "references/usa/ranger.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Ranger",
+          "src": "captures/usa/ranger.webp"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Chinese Agent",
+          "src": "captures/china/chinese-agent.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Ranger",
+          "src": "captures/first-person/ranger-held.webp"
+        },
+        {
+          "kind": "aim",
+          "label": "Aimed view · Ranger",
+          "src": "captures/first-person/ranger-aim.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Ranger",
+          "src": "captures/first-person/widescreen/ranger-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "Aimed view · widescreen · Ranger",
+          "src": "captures/first-person/widescreen/ranger-aim.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Chinese Agent",
+          "src": "captures/first-person/chinese-agent-held.webp"
+        },
+        {
+          "kind": "skirmish",
+          "label": "Ranger at eye level",
+          "src": "captures/first-person/skirmish/ranger-eye.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPFlashbang",
+      "name": "Flashbang launcher",
+      "unit": "Ranger",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "The Ranger raises the same carbine in flashbang mode. The first-person model adds a shallow launcher beneath the front shroud.",
+      "model": "models/FPFlashbang.glb",
+      "thumbnail": "captures/first-person/ranger-flashbang-held.webp",
+      "skins": [
+        "AIRNGR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Flashbang mode",
+          "src": "references/usa/ranger-flashbang.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Flashbang mode",
+          "src": "captures/usa/ranger-flashbang.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Flashbang mode",
+          "src": "captures/first-person/ranger-flashbang-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPMissile",
+      "name": "Missile Defender launcher",
+      "unit": "Missile Defender",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon"
+      ],
+      "description": "Thick end collars frame the launcher tube. A tall, offset sight distinguishes the Missile Defender from the other shoulder-launcher infantry.",
+      "model": "models/FPMissile.glb",
+      "thumbnail": "captures/first-person/missile-defender-held.webp",
+      "skins": [
+        "NITHNT_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Missile defender",
+          "src": "references/usa/missile-defender.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Missile defender",
+          "src": "captures/usa/missile-defender.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Missile defender",
+          "src": "captures/first-person/missile-defender-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Missile defender",
+          "src": "captures/first-person/widescreen/missile-defender-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPPathfinder",
+      "name": "Pathfinder rifle",
+      "unit": "Pathfinder",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "The long narrow rifle projects beyond the camouflage cape. The GC_Slth mission sniper also uses this skin, although its local barracks has no sniper training button.",
+      "model": "models/FPPathfinder.glb",
+      "thumbnail": "captures/first-person/pathfinder-held.webp",
+      "skins": [
+        "AIPFDR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Pathfinder",
+          "src": "references/usa/pathfinder.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Pathfinder",
+          "src": "captures/usa/pathfinder.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Pathfinder",
+          "src": "captures/first-person/pathfinder-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPBurton",
+      "name": "Burton’s rifle",
+      "unit": "Colonel Burton",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "A deep olive receiver sits over a short box magazine, with a small barrel projecting from the forward shroud.",
+      "model": "models/FPBurton.glb",
+      "thumbnail": "captures/first-person/burton-held.webp",
+      "skins": [
+        "AIHERO_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Colonel Burton",
+          "src": "references/usa/burton.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Colonel Burton",
+          "src": "captures/usa/burton.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Colonel Burton",
+          "src": "captures/first-person/burton-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPBurtonKnife",
+      "name": "Burton’s knife",
+      "unit": "Colonel Burton",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "The silver blade and dark grip follow Burton’s separate knife mesh. His retail stab animation exposes its broad, flat face.",
+      "model": "models/FPBurtonKnife.glb",
+      "thumbnail": "captures/first-person/burton-knife-held.webp",
+      "skins": [
+        "AIHERO_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Knife",
+          "src": "references/usa/burton-knife.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Knife",
+          "src": "captures/usa/burton-knife.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Knife",
+          "src": "captures/first-person/burton-knife-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPCharge",
+      "name": "Charge pack",
+      "unit": "Colonel Burton",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "Burton’s planting animation provides the visible green pack. The first-person view shows it braced between both hands.",
+      "model": "models/FPCharge.glb",
+      "thumbnail": "captures/first-person/burton-charge-held.webp",
+      "skins": [
+        "AIHERO_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Charge pack",
+          "src": "references/usa/burton-pack.png"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Charge pack",
+          "src": "captures/first-person/burton-charge-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPPilot",
+      "name": "Pilot radio",
+      "unit": "Pilot",
+      "faction": "usa",
+      "armies": [
+        "usa-standard",
+        "usa-air-force",
+        "usa-laser",
+        "usa-superweapon",
+        "china-boss"
+      ],
+      "description": "The ejected pilot carries a compact rectangular radio. Its edge and recessed face are visible beside his hand.",
+      "model": "models/FPPilot.glb",
+      "thumbnail": "captures/first-person/pilot-held.webp",
+      "skins": [
+        "AIRPLT_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Pilot",
+          "src": "references/usa/pilot.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Pilot",
+          "src": "captures/usa/pilot.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Pilot",
+          "src": "captures/first-person/pilot-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPRedGuard",
+      "name": "Red Guard rifle",
+      "unit": "Red Guard",
+      "faction": "china",
+      "armies": [
+        "china-standard",
+        "china-tank",
+        "china-nuclear"
+      ],
+      "description": "A thin silver bayonet extends from the dark teal rifle. The blade remains part of the same model when the Red Guard switches attack mode.",
+      "model": "models/FPRedGuard.glb",
+      "thumbnail": "captures/first-person/red-guard-held.webp",
+      "skins": [
+        "NICNSC_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Red Guard",
+          "src": "references/china/red-guard.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Red Guard",
+          "src": "captures/china/red-guard.webp"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Bayonet mode",
+          "src": "captures/china/red-guard-bayonet.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Red Guard",
+          "src": "captures/first-person/red-guard-held.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Bayonet mode",
+          "src": "captures/first-person/red-guard-bayonet-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPMinigunner",
+      "name": "Minigunner",
+      "unit": "Minigunner",
+      "faction": "china",
+      "armies": [
+        "china-infantry"
+      ],
+      "description": "Three bright parallel barrels form a wide nose against the teal body. General Fai’s trooper has its own retail gun mesh.",
+      "model": "models/FPMinigunner.glb",
+      "thumbnail": "captures/first-person/minigunner-held.webp",
+      "skins": [
+        "NICNSCI_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Minigunner",
+          "src": "references/china/minigunner.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Minigunner",
+          "src": "captures/china/minigunner.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Minigunner",
+          "src": "captures/first-person/minigunner-held.webp"
+        },
+        {
+          "kind": "aim",
+          "label": "Aimed view · Minigunner",
+          "src": "captures/first-person/minigunner-aim.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Minigunner",
+          "src": "captures/first-person/widescreen/minigunner-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "Aimed view · widescreen · Minigunner",
+          "src": "captures/first-person/widescreen/minigunner-aim.webp"
+        },
+        {
+          "kind": "detail",
+          "label": "Barrel cluster close-up",
+          "src": "models/minigunner-detail.png"
+        }
+      ]
+    },
+    {
+      "id": "FPTankHunter",
+      "name": "Tank Hunter launcher",
+      "unit": "Tank Hunter",
+      "faction": "china",
+      "armies": [
+        "china-standard",
+        "china-infantry",
+        "china-tank",
+        "china-nuclear",
+        "china-boss"
+      ],
+      "description": "A narrow green tube terminates in a projecting pointed round. In profile the nose is much wider than the shaft immediately behind it.",
+      "model": "models/FPTankHunter.glb",
+      "thumbnail": "captures/first-person/tank-hunter-held.webp",
+      "skins": [
+        "NIMSST_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Tank Hunter",
+          "src": "references/china/tank-hunter.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Tank Hunter",
+          "src": "captures/china/tank-hunter.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Tank Hunter",
+          "src": "captures/first-person/tank-hunter-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Tank Hunter",
+          "src": "captures/first-person/widescreen/tank-hunter-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPHacker",
+      "name": "Hacker terminal",
+      "unit": "Hacker",
+      "faction": "china",
+      "armies": [
+        "china-standard",
+        "china-infantry",
+        "china-tank",
+        "china-nuclear",
+        "china-boss"
+      ],
+      "description": "The Hacker opens a green case with a light inner panel. The Super Hacker uses the same case and skeleton.",
+      "model": "models/FPHacker.glb",
+      "thumbnail": "captures/first-person/hacker-held.webp",
+      "skins": [
+        "NIHCKR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Hacker",
+          "src": "references/china/hacker.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Hacker",
+          "src": "captures/china/hacker.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Hacker",
+          "src": "captures/first-person/hacker-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPLotus",
+      "name": "Lotus field case",
+      "unit": "Black Lotus",
+      "faction": "china",
+      "armies": [
+        "china-standard",
+        "china-infantry",
+        "china-tank",
+        "china-nuclear",
+        "china-boss"
+      ],
+      "description": "Black Lotus kneels over a blue field case with a separate upright lid. Super Lotus shares the same retail skin.",
+      "model": "models/FPLotus.glb",
+      "thumbnail": "captures/first-person/black-lotus-held.webp",
+      "skins": [
+        "NIHERO_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Black lotus",
+          "src": "references/china/black-lotus.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Black lotus",
+          "src": "captures/china/black-lotus.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Black lotus",
+          "src": "captures/first-person/black-lotus-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Black lotus",
+          "src": "captures/first-person/widescreen/black-lotus-held.webp"
+        },
+        {
+          "kind": "skirmish",
+          "label": "Lotus capturing a building",
+          "src": "captures/first-person/skirmish/lotus-capture.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPRebel",
+      "name": "Rebel rifle",
+      "unit": "Rebel",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-stealth"
+      ],
+      "description": "A tapered upper and short hanging magazine give the Rebel rifle its overhead and side profiles.",
+      "model": "models/FPRebel.glb",
+      "thumbnail": "captures/first-person/rebel-held.webp",
+      "skins": [
+        "UIRGRD_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Rebel",
+          "src": "references/gla/rebel.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Rebel",
+          "src": "captures/gla/rebel.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Rebel",
+          "src": "captures/first-person/rebel-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPToxin",
+      "name": "Toxin Rebel weapon",
+      "unit": "Toxin Rebel",
+      "faction": "gla",
+      "armies": [
+        "gla-toxin",
+        "gla-gc-toxin"
+      ],
+      "description": "The retail carrier gains twin cylinders while retaining the Rebel receiver silhouette. A hose connection identifies the toxin version up close.",
+      "model": "models/FPToxin.glb",
+      "thumbnail": "captures/first-person/toxin-rebel-held.webp",
+      "skins": [
+        "UIRGRDTOX_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Toxin rebel",
+          "src": "references/gla/toxin-rebel.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Toxin rebel",
+          "src": "captures/gla/toxin-rebel.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Toxin rebel",
+          "src": "captures/first-person/toxin-rebel-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPRPG",
+      "name": "RPG launcher",
+      "unit": "RPG Trooper",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-stealth",
+        "china-boss"
+      ],
+      "description": "The olive tube flares at the heel and carries a pointed round. Dr. Thrax’s playable Tunnel Defender uses this same retail carrier.",
+      "model": "models/FPRPG.glb",
+      "thumbnail": "captures/first-person/rpg-trooper-held.webp",
+      "skins": [
+        "UITUNF_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Rpg trooper",
+          "src": "references/gla/rpg-trooper.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Rpg trooper",
+          "src": "captures/gla/rpg-trooper.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Rpg trooper",
+          "src": "captures/first-person/rpg-trooper-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPToxinRPG",
+      "name": "Toxin RPG launcher",
+      "unit": "Campaign Tunnel Defender",
+      "faction": "gla",
+      "armies": [
+        "gla-gc-toxin"
+      ],
+      "description": "The campaign toxin carrier adds a tank to the familiar RPG silhouette. Its separate retail skin belongs to the GC_Chem Tunnel Defender.",
+      "model": "models/FPToxinRPG.glb",
+      "thumbnail": "captures/first-person/campaign-toxin-rpg-held.webp",
+      "skins": [
+        "UITUNFTOX_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Campaign toxin rpg",
+          "src": "references/gla/campaign-toxin-rpg.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Campaign toxin rpg",
+          "src": "captures/gla/campaign-toxin-rpg.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Campaign toxin rpg",
+          "src": "captures/first-person/campaign-toxin-rpg-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPStinger",
+      "name": "Stinger launcher",
+      "unit": "Stinger Soldier",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth"
+      ],
+      "description": "The Stinger Site crew carries a long gray tube with a thick open-ended front sleeve.",
+      "model": "models/FPStinger.glb",
+      "thumbnail": "captures/first-person/stinger-soldier-held.webp",
+      "skins": [
+        "UISMSD_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Stinger soldier",
+          "src": "references/gla/stinger-soldier.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Stinger soldier",
+          "src": "captures/gla/stinger-soldier.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Stinger soldier",
+          "src": "captures/first-person/stinger-soldier-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPKell",
+      "name": "Kell’s scoped rifle",
+      "unit": "Jarmen Kell",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth",
+        "china-boss"
+      ],
+      "description": "A brown stock and alternating light and dark patches mark the rifle above Kell’s shoulder. The scoped view follows his sniper role.",
+      "model": "models/FPKell.glb",
+      "thumbnail": "captures/first-person/jarmen-kell-held.webp",
+      "skins": [
+        "UIHERO_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Jarmen kell",
+          "src": "references/gla/jarmen-kell.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Jarmen kell",
+          "src": "captures/gla/jarmen-kell.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Jarmen kell",
+          "src": "captures/first-person/jarmen-kell-held.webp"
+        },
+        {
+          "kind": "aim",
+          "label": "Aimed view · Jarmen kell",
+          "src": "captures/first-person/jarmen-kell-aim.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Jarmen kell",
+          "src": "captures/first-person/widescreen/jarmen-kell-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "Aimed view · widescreen · Jarmen kell",
+          "src": "captures/first-person/widescreen/jarmen-kell-aim.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPHijacker",
+      "name": "Hijacker hands",
+      "unit": "Hijacker",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth"
+      ],
+      "description": "The Hijacker approaches on foot with empty hands. The radio aerial visible above his shoulder belongs to his carried gear.",
+      "model": "models/FPHijacker.glb",
+      "thumbnail": "captures/first-person/hijacker-held.webp",
+      "skins": [
+        "UIHJCK_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Hijacker",
+          "src": "references/gla/hijacker.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Hijacker",
+          "src": "captures/gla/hijacker.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Hijacker",
+          "src": "captures/first-person/hijacker-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPSaboteur",
+      "name": "Saboteur hands",
+      "unit": "Saboteur",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-stealth"
+      ],
+      "description": "Dark cuffs and exposed hands match the infiltration specialist’s standing pose.",
+      "model": "models/FPSaboteur.glb",
+      "thumbnail": "captures/first-person/saboteur-held.webp",
+      "skins": [
+        "UISABOTR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Saboteur",
+          "src": "references/gla/saboteur.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Saboteur",
+          "src": "captures/gla/saboteur.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Saboteur",
+          "src": "captures/first-person/saboteur-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPTerrorist",
+      "name": "Terrorist hands",
+      "unit": "Terrorist",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth",
+        "china-boss"
+      ],
+      "description": "The retail equipment is strapped to the torso and back. The first-person pose keeps both hands free.",
+      "model": "models/FPTerrorist.glb",
+      "thumbnail": "captures/first-person/terrorist-held.webp",
+      "skins": [
+        "UITRST_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Terrorist",
+          "src": "references/gla/terrorist.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Terrorist",
+          "src": "captures/gla/terrorist.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Terrorist",
+          "src": "captures/first-person/terrorist-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Terrorist",
+          "src": "captures/first-person/widescreen/terrorist-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPWorker",
+      "name": "Worker hands",
+      "unit": "Worker",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth"
+      ],
+      "description": "The Worker walks empty-handed between jobs. Construction, mine clearing and supply carrying each bring a different prop into view.",
+      "model": "models/FPWorker.glb",
+      "thumbnail": "captures/first-person/worker-held.webp",
+      "skins": [
+        "UIWRKR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Worker",
+          "src": "captures/gla/worker.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Worker",
+          "src": "captures/first-person/worker-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Worker",
+          "src": "captures/first-person/widescreen/worker-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPWorkerBuild",
+      "name": "Construction hammer",
+      "unit": "Worker",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth"
+      ],
+      "description": "The construction animation swings a long handle with a broad rectangular hammer head. Both hands support the shaft.",
+      "model": "models/FPWorkerBuild.glb",
+      "thumbnail": "captures/first-person/worker-build-held.webp",
+      "skins": [
+        "UIWRKR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Construction",
+          "src": "references/gla/worker-build.png"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Construction",
+          "src": "captures/first-person/worker-build-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPWorkerMine",
+      "name": "Mine detector",
+      "unit": "Worker",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth"
+      ],
+      "description": "A slim shaft connects the Worker’s control box to a pale search head. The original exposes this mesh while clearing mines.",
+      "model": "models/FPWorkerMine.glb",
+      "thumbnail": "captures/first-person/worker-detector-held.webp",
+      "skins": [
+        "UIWRKR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Worker",
+          "src": "references/gla/worker.png"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Mine clearing",
+          "src": "captures/first-person/worker-detector-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPSupply",
+      "name": "Supply crate",
+      "unit": "Worker",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "gla-gc-toxin",
+        "gla-gc-stealth"
+      ],
+      "description": "The Worker carries a square crate with a contrasting lid and stenciled sides. Its width changes how the hands frame the view.",
+      "model": "models/FPSupply.glb",
+      "thumbnail": "captures/first-person/worker-crate-held.webp",
+      "skins": [
+        "UIWRKR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Supply crate",
+          "src": "references/gla/worker-box.png"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Carrying supplies",
+          "src": "captures/first-person/worker-crate-held.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "First person · widescreen · Carrying supplies",
+          "src": "captures/first-person/widescreen/worker-crate-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPMobPistol",
+      "name": "Mob pistol",
+      "unit": "Angry Mob",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "china-boss"
+      ],
+      "description": "Three mob member skins share the short, dark pistol. The retail player selects their group, while individual previews show the sidearm in hand.",
+      "model": "models/FPMobPistol.glb",
+      "thumbnail": "captures/first-person/mob/mob-pistol-preview.webp",
+      "skins": [
+        "UIMOB01_SKN",
+        "UIMOB03_SKN",
+        "UIMOB05_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob member 01",
+          "src": "references/gla/mob-pistol.png"
+        },
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob member 03",
+          "src": "references/gla/mob-pistol-03.png"
+        },
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob member 05",
+          "src": "references/gla/mob-pistol-05.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob member 01",
+          "src": "captures/gla/mob-pistol.webp"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob member 03",
+          "src": "captures/gla/mob-pistol-03.webp"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob member 05",
+          "src": "captures/gla/mob-pistol-05.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob member 01",
+          "src": "captures/first-person/mob/mob-pistol-preview.webp"
+        },
+        {
+          "kind": "widescreen",
+          "label": "Mob member camera · widescreen · Mob member 01",
+          "src": "captures/first-person/widescreen/mob-pistol-preview.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob member 03",
+          "src": "captures/first-person/mob/mob-pistol-03-preview.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob member 05",
+          "src": "captures/first-person/mob/mob-pistol-05-preview.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPMobRock",
+      "name": "Mob rock",
+      "unit": "Angry Mob",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "china-boss"
+      ],
+      "description": "The irregular stone fits in one hand. Two retail member skins carry it before the mob receives rifles.",
+      "model": "models/FPMobRock.glb",
+      "thumbnail": "captures/first-person/mob/mob-rock-preview.webp",
+      "skins": [
+        "UIMOB02_SKN",
+        "UIMOB04_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob member 02",
+          "src": "references/gla/mob-rock.png"
+        },
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob member 04",
+          "src": "references/gla/mob-rock-04.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob member 02",
+          "src": "captures/gla/mob-rock.webp"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob member 04",
+          "src": "captures/gla/mob-rock-04.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob member 02",
+          "src": "captures/first-person/mob/mob-rock-preview.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob member 04",
+          "src": "captures/first-person/mob/mob-rock-04-preview.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPMobBottle",
+      "name": "Mob bottle",
+      "unit": "Angry Mob",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "china-boss"
+      ],
+      "description": "The throwing member holds an amber bottle with a narrow neck. The attack pose separates it from the similarly dressed rock thrower.",
+      "model": "models/FPMobBottle.glb",
+      "thumbnail": "captures/first-person/mob/mob-molotov-preview.webp",
+      "skins": [
+        "UIMOB02_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob molotov",
+          "src": "references/gla/mob-molotov.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob molotov",
+          "src": "captures/gla/mob-molotov.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob molotov",
+          "src": "captures/first-person/mob/mob-molotov-preview.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPMobRifle",
+      "name": "Mob rifle",
+      "unit": "Angry Mob",
+      "faction": "gla",
+      "armies": [
+        "gla-standard",
+        "gla-toxin",
+        "gla-demolition",
+        "gla-stealth",
+        "china-boss"
+      ],
+      "description": "Arm the Mob equips the rifle-carrying member states with a long upper body and a curved magazine.",
+      "model": "models/FPMobRifle.glb",
+      "thumbnail": "captures/first-person/mob/mob-rifle-preview.webp",
+      "skins": [
+        "UIMOB01_SKN",
+        "UIMOB02_SKN",
+        "UIMOB03_SKN",
+        "UIMOB04_SKN",
+        "UIMOB05_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Mob rifle",
+          "src": "references/gla/mob-rifle.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Mob rifle",
+          "src": "captures/gla/mob-rifle.webp"
+        },
+        {
+          "kind": "held",
+          "label": "Mob member camera · Mob rifle",
+          "src": "captures/first-person/mob/mob-rifle-preview.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPTech",
+      "name": "Decontamination sprayer",
+      "unit": "Biohazard Technician",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The silver housing narrows into a blue nozzle. This USA scenario unit is marked unbuildable in the retail infantry definition.",
+      "model": "models/FPTech.glb",
+      "thumbnail": "captures/first-person/biohazard-tech-held.webp",
+      "skins": [
+        "AITECH_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Biohazard tech",
+          "src": "references/usa/biohazard-tech.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Biohazard tech",
+          "src": "captures/usa/biohazard-tech.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Biohazard tech",
+          "src": "captures/first-person/biohazard-tech-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPUSAOfficer",
+      "name": "US officer sidearm",
+      "unit": "American Officer",
+      "faction": "campaign",
+      "armies": [],
+      "description": "A compact dark sidearm follows the officer’s firing pose. The flat top and squared front remain legible above the hands.",
+      "model": "models/FPUSAOfficer.glb",
+      "thumbnail": "captures/first-person/american-officer-held.webp",
+      "skins": [
+        "AIOFCR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · American officer",
+          "src": "references/usa/american-officer.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · American officer",
+          "src": "captures/usa/american-officer.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · American officer",
+          "src": "captures/first-person/american-officer-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPCIAOfficer",
+      "name": "CIA officer sidearm",
+      "unit": "CIA Officer",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The CIA Officer uses the American officer firing rig with a separate suited skin. Its sidearm has a light upper edge.",
+      "model": "models/FPCIAOfficer.glb",
+      "thumbnail": "captures/first-person/cia-officer-held.webp",
+      "skins": [
+        "AICIAOFF_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Cia officer",
+          "src": "references/usa/cia-officer.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Cia officer",
+          "src": "captures/usa/cia-officer.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Cia officer",
+          "src": "captures/first-person/cia-officer-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPBriefcase",
+      "name": "Service briefcase",
+      "unit": "Secret Service",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The agent holds a closed rectangular case at thigh height. The thin top edge and broad face define the close-up prop.",
+      "model": "models/FPBriefcase.glb",
+      "thumbnail": "captures/first-person/secret-service-held.webp",
+      "skins": [
+        "AISSRV_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Secret service",
+          "src": "references/usa/secret-service.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Secret service",
+          "src": "captures/usa/secret-service.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Secret service",
+          "src": "captures/first-person/secret-service-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPChinaOfficer",
+      "name": "Chinese officer sidearm",
+      "unit": "Chinese Officer",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The Chinese officer carries a separately modeled dark sidearm. Its squared upper and short grip follow the retail profile.",
+      "model": "models/FPChinaOfficer.glb",
+      "thumbnail": "captures/first-person/chinese-officer-held.webp",
+      "skins": [
+        "NIOFCR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Chinese officer",
+          "src": "references/china/chinese-officer.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Chinese officer",
+          "src": "captures/china/chinese-officer.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Chinese officer",
+          "src": "captures/first-person/chinese-officer-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPPoliceCase",
+      "name": "Secret Police case",
+      "unit": "Secret Police",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The Secret Police use the older Hacker model. Its folded green case appears in the default bind pose.",
+      "model": "models/FPPoliceCase.glb",
+      "thumbnail": "captures/first-person/secret-police-held.webp",
+      "skins": [
+        "NIHACKER"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Secret police",
+          "src": "references/china/secret-police.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Secret police",
+          "src": "captures/china/secret-police.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Secret police",
+          "src": "captures/first-person/secret-police-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPUN",
+      "name": "UN rifle",
+      "unit": "UN Soldier",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The UN Soldier carries a narrow rifle with a light strip along its upper surface. Pale blue field colors carry through to the sleeves.",
+      "model": "models/FPUN.glb",
+      "thumbnail": "captures/first-person/un-soldier-held.webp",
+      "skins": [
+        "CIUNSL_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Un soldier",
+          "src": "references/usa/un-soldier.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Un soldier",
+          "src": "captures/campaign/un-soldier.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Un soldier",
+          "src": "captures/first-person/un-soldier-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPPartisan",
+      "name": "Paired partisan props",
+      "unit": "Partisan 01",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The first partisan carries a dark rectangular piece in each hand. Both tips show a bright effect in the live retail view.",
+      "model": "models/FPPartisan.glb",
+      "thumbnail": "captures/first-person/partisan-01-held.webp",
+      "skins": [
+        "UIPART_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Partisan 01",
+          "src": "references/campaign/partisan-01.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Partisan 01",
+          "src": "captures/campaign/partisan-01.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Partisan 01",
+          "src": "captures/first-person/partisan-01-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPPartisan2",
+      "name": "Partisan long prop",
+      "unit": "Partisan 02",
+      "faction": "campaign",
+      "armies": [],
+      "description": "The second partisan holds a single long, slim prop with a green upper edge and a bright tip.",
+      "model": "models/FPPartisan2.glb",
+      "thumbnail": "captures/first-person/partisan-02-held.webp",
+      "skins": [
+        "UIPART2_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Partisan 02",
+          "src": "references/campaign/partisan-02.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Partisan 02",
+          "src": "captures/campaign/partisan-02.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Partisan 02",
+          "src": "captures/first-person/partisan-02-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPPartisan3",
+      "name": "Partisan short prop",
+      "unit": "Partisan 03",
+      "faction": "campaign",
+      "armies": [],
+      "description": "This single dark prop has a broader triangular side silhouette. The live view shows a bright effect at its tip.",
+      "model": "models/FPPartisan3.glb",
+      "thumbnail": "captures/first-person/partisan-03-held.webp",
+      "skins": [
+        "UIPRTSN3_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Partisan 03",
+          "src": "references/campaign/partisan-03.png"
+        },
+        {
+          "kind": "retail",
+          "label": "Live overhead and oblique views · Partisan 03",
+          "src": "captures/campaign/partisan-03.webp"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Partisan 03",
+          "src": "captures/first-person/partisan-03-held.webp"
+        }
+      ]
+    },
+    {
+      "id": "FPHands",
+      "name": "Civilian hands",
+      "unit": "Civilian",
+      "faction": "campaign",
+      "armies": [],
+      "description": "An open-handed pose covers civilians and unarmed mission characters. The Ambassador study and civilian game capture show two examples.",
+      "model": "models/FPHands.glb",
+      "thumbnail": "captures/first-person/civilian-held.webp",
+      "skins": [
+        "CIAMAN01_SKN",
+        "NIAMBSDR_SKN"
+      ],
+      "images": [
+        {
+          "kind": "study",
+          "label": "Retail model study · Ambassador",
+          "src": "references/china/ambassador.png"
+        },
+        {
+          "kind": "held",
+          "label": "First person · Civilian",
+          "src": "captures/first-person/civilian-held.webp"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "kind": "overview",
+      "label": "Retail and first-person comparison",
+      "src": "captures/overview.webp"
+    },
+    {
+      "kind": "gallery",
+      "label": "Complete equipment gallery",
+      "src": "models/gallery.png"
+    },
+    {
+      "kind": "skirmish",
+      "label": "Skirmish before entering first person",
+      "src": "captures/first-person/skirmish/rts-before.webp"
+    },
+    {
+      "kind": "skirmish",
+      "label": "Skirmish after returning to command view",
+      "src": "captures/first-person/skirmish/rts-after.webp"
+    }
+  ]
+}

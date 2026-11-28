@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% block title %}{{ item.name }}{% endblock %}
+{% block description %}{{ item.description }}{% endblock %}
+{% block head %}<script type="module" src="{{ url('static/viewer.js') }}"></script>{% endblock %}
+{% block content %}
+<div class="shell detail-page">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ url('') }}">Armory</a><span>/</span><a href="{{ url(faction.url) }}">{{ faction.name }}</a><span>/</span><span aria-current="page">{{ item.name }}</span></nav>
+  <div class="detail-head"><p class="micro section-kicker">{{ faction.name }}{% if item.unit != item.name %} / {{ item.unit }}{% endif %}</p><h1>{{ item.name }}</h1></div>
+  <div class="exhibit">
+    <div class="inspection" data-model-stage data-model="{{ url(item.model) }}" data-id="{{ item.id }}">
+      <div class="inspection-field">
+        <img class="poster" src="{{ url('static/art/' ~ item.id ~ '.webp') }}" width="1100" height="600" alt="{{ item.name }} equipment model">
+        <span class="plot-corner c-tl"></span><span class="plot-corner c-br"></span>
+      </div>
+      <div class="inspection-tools"><span class="micro" data-stage-label>Model preview</span>
+        <button type="button" class="button dark" data-load hidden>Open 3D viewer <span aria-hidden="true">↗</span></button>
+        <div class="viewer-controls" data-controls hidden>
+          <button type="button" data-zoom="in" title="Zoom in" aria-label="Zoom in">+</button>
+          <button type="button" data-zoom="out" title="Zoom out" aria-label="Zoom out">−</button>
+          <button type="button" data-reset>Reset view</button>
+        </div>
+      </div>
+      <p class="viewer-message" aria-live="polite" data-feedback hidden></p>
+    </div>
+    <aside class="object-record">
+      <h2>Equipment record</h2><p class="record-description">{{ item.description }}</p>
+      <dl><div><dt>Unit</dt><dd>{{ item.unit }}</dd></div>
+       <div><dt>Faction</dt><dd><a href="{{ url(faction.url) }}">{{ faction.name }}</a></dd></div>
+       {% if item.skins %}<div><dt>Retail skin</dt><dd class="technical">{% for skin in item.skins %}<span>{{ skin }}</span>{% endfor %}</dd></div>{% endif %}
+      </dl>
+      <a class="button primary" href="{{ url(item.model) }}" download>Download 3D model <span class="filetype">GLB ↓</span></a>
+    </aside>
+  </div>
+  {% if item.images %}<section class="media-section" id="images">
+    <div class="section-top"><div><p class="micro section-kicker">Visual references</p><h2>Images &amp; field captures</h2></div></div>
+    <div class="media-grid">{% for image in item.images %}
+      <a class="media-card" href="{{ url(image.src) }}"><img loading="lazy" src="{{ url(image.src) }}" alt="{{ image.label }}" width="480" height="280"><div><span>{{ image.label }}</span><span aria-hidden="true">↗</span></div></a>
+    {% endfor %}</div>
+  </section>{% endif %}
+  {% if armies %}<section class="availability"><h2>Army rosters</h2><div class="chips">{% for a in armies %}<a href="{{ url(a.url) }}">{{ a.name }} <span aria-hidden="true">→</span></a>{% endfor %}</div></section>{% endif %}
+  {% if prev_item or next_item %}<nav class="adjacent" aria-label="More equipment in this faction">
+    {% if prev_item %}<a href="{{ url(prev_item.url) }}"><span class="micro">← Previous model</span><strong>{{ prev_item.name }}</strong></a>{% endif %}
+    {% if next_item %}<a class="next" href="{{ url(next_item.url) }}"><span class="micro">Next model →</span><strong>{{ next_item.name }}</strong></a>{% endif %}
+  </nav>{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14242f">
+  <meta name="description" content="{% block description %}Explore infantry equipment from Command &amp; Conquer Generals Zero Hour, with original 3D models, retail studies and in-game captures.{% endblock %}">
+  <title>{% block title %}Infantry armory{% endblock %} | GeneralsX</title>
+  <link rel="canonical" href="{{ page_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:url" content="{{ page_url }}">
+  <meta property="og:title" content="{{ self.title() }} | GeneralsX">
+  <meta property="og:description" content="{{ self.description() }}">
+  <meta property="og:image" content="{{ site.base_url ~ (item.thumbnail if section == 'model' else 'static/art/armory-share.jpg') }}">
+  <meta property="og:image:alt" content="{{ item.name ~ ' in Zero Hour' if section == 'model' else 'GeneralsX Infantry Armory, featuring the Infantry General’s Minigunner' }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{ url('static/art/generalsx.webp') }}" type="image/webp">
+  <link rel="stylesheet" href="{{ url('static/armory.css') }}">
+  <script defer src="{{ url('static/armory.js') }}"></script>
+  {% block head %}{% endblock %}
+</head>
+<body class="page-{{ section }} {% if faction is defined %}theme-{{ faction.id }}{% endif %}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="{{ url('') }}" aria-label="GeneralsX infantry armory home">
+        <img src="{{ url('static/art/generalsx.webp') }}" width="44" height="44" alt="">
+        <span>GENERALS<span class="brand-x">X</span></span>
+      </a>
+      <span class="brand-context">ZERO HOUR</span>
+      <nav aria-label="Main navigation">
+        <a {% if section == 'home' %}aria-current="page"{% endif %} href="{{ url('') }}">Armory</a>
+        <a href="{{ url('') }}#factions" {% if section in ['faction','army'] %}class="current"{% endif %}>Factions</a>
+        <a href="{{ url(misc.url) }}" {% if section == 'misc' %}aria-current="page"{% endif %}>Misc. units</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  <footer class="footer"><div class="shell footer-inner">
+    <a class="footer-brand" href="{{ url('') }}">GeneralsX <span>/</span> Infantry armory</a>
+    <div><a href="{{ site.repo_url }}">Repository <span aria-hidden="true">↗</span></a>
+    <a href="{{ url(site.archive) }}" download>Download game archive <span aria-hidden="true">↓</span></a></div>
+  </div></footer>
+</body>
+</html>

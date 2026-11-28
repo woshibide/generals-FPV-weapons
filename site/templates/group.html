@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% import 'components.html' as ui with context %}
+{% block title %}{{ army.name if section == 'army' else faction.name }}{% endblock %}
+{% block content %}
+<div class="group-mast theme-{{ faction.id }}">
+ <div class="shell">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ url('') }}">Armory</a><span>/</span>{% if section == 'army' %}<a href="{{ url(faction.url) }}">{{ faction.name }}</a><span>/</span><span aria-current="page">{{ army.name }}</span>{% else %}<span aria-current="page">{{ faction.name }}</span>{% endif %}</nav>
+  <div class="group-head">
+   <div><p class="micro hero-kicker"><span></span>{% if section == 'army' %}{{ faction.name }} / Army roster{% elif section == 'misc' %}Zero Hour / Campaign and support{% else %}Zero Hour / Faction{% endif %}</p>
+     <h1>{{ army.name if section == 'army' else faction.name }}</h1>
+     {% if section == 'army' %}<p>{{ army.description }}</p>{% elif section == 'misc' %}<p>Campaign characters, civilians and support equipment from across Zero Hour.</p>{% else %}<p>Explore {{ faction.name }} armies and inspect their infantry equipment.</p>{% endif %}
+   </div><img class="group-unit" src="{{ url('static/art/' ~ faction.id ~ '-infantry.webp') }}" alt="" width="448" height="260">
+  </div>
+ </div>
+</div>
+<div class="shell index-content">
+ {% if section != 'army' and armies %}<section class="armies-section"><div class="section-top"><div><p class="micro section-kicker">Army rosters</p><h2>{% if section == 'misc' %}Unit groups{% else %}Armies{% endif %}</h2></div></div>{{ ui.army_links(armies) }}</section>{% endif %}
+ {{ ui.items_grid(items,'Infantry equipment') }}
+</div>
+{% endblock %}
